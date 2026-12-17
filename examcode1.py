@@ -1,0 +1,7 @@
+USN=str(input("Enter the USN :"))
+NAME=input("Enter the Name :")
+Email=str(input("Enter the Email :"))
+Mobile=int(input("Enter the Mobile :"))
+print("USN\t"           "NAME\t"          "Email\t"          "Mobile\t")
+print("***"*25)
+print(""+str(USN)+"\t "+str(NAME)+"\t "+str(Email)+"\t "+str(Mobile)+"\t")

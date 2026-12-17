@@ -1,0 +1,38 @@
+f=open("notes.txt","w")
+f.write(input("Enter a line to write :")+"\n")
+f.close()
+f=open("notes.txt","a")
+f.write(input("Enter a line to append:")+"\n")
+f.close()
+f=open("notes.txt","r")
+content=f.read()
+f.close()
+print("\n -----File Content----")
+print(content)
+print("Number of characters :",le(content))
+print("Number of words :",len(content.split()))
+print("Number of lines :",lrn(content.splitlines()))
+
+f=open("notes.txt","r")
+print("Using read():")
+print(f.read())
+f.close()
+f=open("notes.txt","r")
+print("Using readline():")
+print(f.readline())
+f.close()
+f=open("\n Line by line with numbers:")
+line_no=1
+for line in f:
+    print(line_no,":",line.strip())
+    line_no=line_no+1
+f.close()
+
+import os
+f=open("notes.txt","r")
+data=f.read()
+f.close()
+f=open("notes_copy.txt","w")
+f.write(data)
+f.close()
+original=open("notes.txt","r").read()

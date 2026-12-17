@@ -1,0 +1,15 @@
+txt=str(input("Enter the sentence :"))
+char=str(input("Enter a character:"))
+substring=str(input("Enter a substring:"))
+re=str(input("Enter a string to replace:"))
+re1=str(input("Enter a string to be replace:"))
+
+count=txt.count(char)
+count1=txt.count(substring)
+split=txt.split()
+
+print("\n The number of times the character ",char," a appears in",txt,"is :")
+print("\n The string after replacing ",re1," with ",re," is:",txt.replace(re1,re))
+print("\n spliting into individual words :",split)
+print("\n the joined sentence is:","-".join(split))
+print("\n The string after converting to tittle case is:",txt.title())
